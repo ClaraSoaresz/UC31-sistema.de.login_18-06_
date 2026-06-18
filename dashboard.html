@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Área da Biblioteca</h1>
+
+        <p>Olá, {{ usuario }}!</p>
+
+        <p>Você está acessando a Biblioteca Virtual.</p>
+
+        <h2>Livros recomendados</h2>
+
+        <ul>
+            <li>Dom Casmurro</li>
+            <li>O Pequeno Príncipe</li>
+            <li>Harry Potter</li>
+            <li>Capitães da Areia</li>
+            <li>A Revolução dos Bichos</li>
+        </ul>
+
+        <a href="/logout" class="botao">Sair</a>
+
+    </div>
+
+</body>
+</html>

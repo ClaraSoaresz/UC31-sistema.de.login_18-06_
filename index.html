@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca Virtual</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📚 Biblioteca Virtual</h1>
+
+        <p>Bem-vindo à nossa biblioteca!</p>
+
+        <h2>Livros disponíveis</h2>
+
+        <ul>
+            {% for livro in livros %}
+                <li>{{ livro }}</li>
+            {% endfor %}
+        </ul>
+
+        <a href="/login" class="botao">Fazer Login</a>
+    </div>
+
+</body>
+</html>
